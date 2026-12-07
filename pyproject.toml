@@ -21,6 +21,7 @@ dependencies = [
 
 [project.urls]
 Homepage = "https://ericfillion.github.io/gleefulsearch/"
+Repository = "https://github.com/EricFillion/gleefulsearch"
 
 [project.scripts]
 gleeful-search-mcp = "gleeful_search.mcp:main"
