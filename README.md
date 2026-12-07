@@ -9,7 +9,9 @@ Gleeful Search is a single-node vector search library with a Python API.
 
 ## Benchmark
 
-[![Median latency, p99 latency, throughput, and RAM usage versus held-out recall on 10 million Wikipedia passages](photos/wiki-benchmark.png)](https://ericfillion.github.io/gleefulsearch/benchmark/)
+
+
+<img width="1512" height="952" alt="wiki-benchmark" src="https://github.com/user-attachments/assets/91b1684a-5dd8-4132-9ea7-c25be398dca0" />
 
 The benchmark tested **Gleeful Search 0.0.1** on an **AMD EPYC 9575F 64-Core Processor** with **16 vCPUs and 32 GB RAM** allocated to the pod. [Interactive chart](https://ericfillion.github.io/gleefulsearch/benchmark/) · [Benchmark protocol](benchmarks/wiki/README.md)
 
@@ -120,8 +122,4 @@ print(hits[0][0])  # 0, the position of "The library opens at 9 AM."
 
 
 To append a built index with new IDs, call `revision = gleeful_search.push_update(addition)`. Gleeful publishes the added vectors under `updates/`. Open the combined index with `GleefulSearch.pull(repo_id, revision=revision)`. [Append and pull example](docs/docs/python.md#append-vectors-and-pull-the-release)
-
-## Benchmark
-
-The [Wikipedia benchmark](benchmarks/wiki/README.md) compares Gleeful with multiple Faiss configurations at 10K, 100K, 1M, and 10M passages.
 
