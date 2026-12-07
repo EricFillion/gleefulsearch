@@ -1,0 +1,31 @@
+[build-system]
+requires = ["maturin>=1.9,<2"]
+build-backend = "maturin"
+
+[project]
+name = "gleefulsearch"
+version = "0.0.1"
+description = "Vector search engine."
+readme = "README.md"
+requires-python = ">=3.11"
+license-files = ["LICENSE"]
+dependencies = [
+    "mcp>=1.30,<2",
+    "huggingface-hub>=0.34,<2",
+    "numpy>=2,<3",
+    "safetensors>=0.8",
+    "sentence-transformers>=3.3,<6",
+    "torch>=2.6",
+]
+
+[project.urls]
+Homepage = "https://ericfillion.github.io/gleefulsearch/"
+
+[project.scripts]
+gleeful-search-mcp = "gleeful_search.mcp:main"
+
+[tool.maturin]
+python-source = "python"
+module-name = "gleeful_search._native"
+features = ["extension-module"]
+exclude = ["**/__pycache__/**", "**/*.pyc", "**/*.pyo"]

@@ -1,0 +1,84 @@
+@media screen {
+  [data-md-color-scheme="slate"] {
+    --md-default-bg-color: #171417;
+    --md-default-fg-color: #f6f3f5;
+    --md-default-fg-color--light: #d8cfd5;
+    --md-default-fg-color--lighter: #b6a7b1;
+    --md-default-fg-color--lightest: #4a4048;
+
+    --md-primary-fg-color: #110f11;
+    --md-primary-bg-color: var(--md-default-fg-color);
+    --md-primary-bg-color--light: var(--md-default-fg-color--light);
+    --md-typeset-a-color: #ff9dad;
+    --md-accent-fg-color: #ffbfcb;
+    --md-accent-fg-color--transparent: #383038;
+    --md-typeset-mark-color: #713144;
+
+    --md-code-bg-color: #262126;
+    --md-code-bg-color--light: rgb(38 33 38 / 90%);
+    --md-code-bg-color--lighter: rgb(38 33 38 / 54%);
+    --md-code-fg-color: var(--md-default-fg-color--light);
+    --md-code-hl-color: var(--md-typeset-a-color);
+    --md-code-hl-color--light: var(--md-typeset-mark-color);
+    --md-code-hl-keyword-color: var(--md-typeset-a-color);
+    --md-code-hl-function-color: #ffd3db;
+    --md-code-hl-string-color: #ddb0bd;
+    --md-code-hl-constant-color: #f58ba4;
+    --md-code-hl-number-color: var(--md-code-hl-constant-color);
+    --md-code-hl-special-color: #ffb3b3;
+    --md-code-hl-comment-color: var(--md-default-fg-color--lighter);
+
+    --md-typeset-table-color: var(--md-default-fg-color--lightest);
+    --md-typeset-table-color--light: var(--md-accent-fg-color--transparent);
+    --md-footer-bg-color: var(--md-primary-fg-color);
+    --md-footer-bg-color--dark: var(--md-primary-fg-color);
+  }
+
+  .md-header::after {
+    content: "";
+    position: absolute;
+    inset: auto 0 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, #ba3045 26%, #e26074 54%, transparent 93%);
+    pointer-events: none;
+  }
+
+  .md-header .md-header__button.md-logo,
+  .md-nav--primary .md-nav__title .md-logo {
+    display: none;
+  }
+
+  .md-search__form,
+  .md-typeset table:not([class]) {
+    background-color: var(--md-code-bg-color);
+  }
+
+  .md-search__form:hover {
+    background-color: var(--md-accent-fg-color--transparent);
+  }
+
+  .md-typeset h1 {
+    color: var(--md-default-fg-color);
+  }
+
+  .md-code__button {
+    color: var(--md-default-fg-color--lighter);
+  }
+
+  .md-typeset table:not([class]) th {
+    color: #ddb0bd;
+    background-color: #201b20;
+  }
+
+  ::selection {
+    color: var(--md-default-fg-color);
+    background: var(--md-typeset-mark-color);
+  }
+}
+
+@media screen and (max-width: 76.234375em) {
+  .md-nav--primary .md-nav__title[for="__drawer"] {
+    height: auto;
+    padding-top: .2rem;
+  }
+}

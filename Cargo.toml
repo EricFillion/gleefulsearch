@@ -1,0 +1,29 @@
+[package]
+name = "gleefulsearch"
+version = "0.0.1"
+edition = "2024"
+rust-version = "1.88"
+publish = false
+include = ["/src/**", "/Cargo.toml", "/Cargo.lock", "/pyproject.toml", "/python/gleeful_search/**/*.py", "/README.md"]
+
+[lib]
+name = "_native"
+crate-type = ["cdylib", "rlib"]
+
+[features]
+default = ["python"]
+python = ["dep:pyo3"]
+extension-module = ["python", "pyo3/extension-module"]
+
+[dependencies]
+bytemuck = "1"
+half = "2"
+matrixmultiply = "0.3"
+memmap2 = "0.9"
+pyo3 = { version = "0.26", features = ["abi3-py311"], optional = true }
+safetensors = "0.6"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[target.'cfg(unix)'.dependencies]
+libc = "0.2"

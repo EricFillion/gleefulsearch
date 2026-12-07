@@ -1,0 +1,36 @@
+site_name: Gleeful Search
+site_url: https://ericfillion.github.io/gleefulsearch/
+site_description: Search an immutable local vector index from Python or MCP.
+
+theme:
+  name: material
+  palette:
+    scheme: slate
+    primary: custom
+    accent: custom
+  features:
+    - content.code.copy
+
+extra_css:
+  - stylesheets/admin-palette.css
+
+extra_javascript:
+  - javascripts/header.js
+
+markdown_extensions:
+  - pymdownx.highlight
+  - pymdownx.superfences
+  - pymdownx.snippets:
+      base_path: [!relative $config_dir/..]
+      check_paths: true
+
+nav:
+  - Home: index.md
+  - Benchmark: benchmark.md
+  - Python: python.md
+  - MCP: mcp.md
+
+validation:
+  links:
+    anchors: warn
+    unrecognized_links: warn

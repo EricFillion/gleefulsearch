@@ -1,0 +1,34 @@
+# Local development
+.venv/
+.idea/
+.DS_Store
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+credentials.json
+search-credentials.json
+gleeful-search-digests.js
+*.pem
+*.key
+
+# Builds and local index storage
+target/
+dist/
+*.so
+*.dylib
+*.pyd
+/gleeful-data/
+/hf-index/
+/backups/
+/docs/site/
+/photos/
+
+# Keep benchmark runners and recorded examples, excluding local working data.
+/benchmarks/*
+!/benchmarks/README.md
+!/benchmarks/wiki/
+/benchmarks/wiki/*
+!/benchmarks/wiki/README.md
+!/benchmarks/wiki/*.py
