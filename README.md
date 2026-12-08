@@ -1,4 +1,18 @@
-# Gleeful Search
+<h1 align="center">
+  Gleeful Search
+</h1>
+
+<p align="center">
+  <a href="https://opensource.org/licenses/Apache-2.0">
+    <img src="https://img.shields.io/badge/License-Apache%202.0-blue.svg" alt="License: Apache-2.0" height="20">
+  </a>
+
+</p>
+
+<p align="center">
+  <strong><a href="https://ericfillion.github.io/gleefulsearch/">https://ericfillion.github.io/gleefulsearch/</a></strong>
+</p>
+
 
 Gleeful Search is a single-node vector search library with a Python API.
 
@@ -14,6 +28,14 @@ Gleeful Search is a single-node vector search library with a Python API.
 <img width="1512" height="952" alt="wiki-benchmark" src="https://github.com/user-attachments/assets/91b1684a-5dd8-4132-9ea7-c25be398dca0" />
 
 The benchmark tested **Gleeful Search 0.0.1** on an **AMD EPYC 9575F 64-Core Processor** with **16 vCPUs and 32 GB RAM** allocated to the pod. [Interactive chart](https://ericfillion.github.io/gleefulsearch/benchmark/) · [Benchmark protocol](benchmarks/wiki/README.md)
+
+## Install from PyPI
+Installing Gleeful Search from PyPI requires Rust 1.88 or newer and Cargo.
+
+```sh
+pip install "gleefulsearch"
+```
+
 
 ## Install from GitHub
 
