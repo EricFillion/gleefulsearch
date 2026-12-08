@@ -61,7 +61,7 @@ Copy and paste the following prompt into your AI assistant:
 
 ```text
 Install and configure the Gleeful Search MCP server by following
-the instructions at https://github.com/EricFillion/search
+the instructions at https://github.com/EricFillion/gleefulsearch
 ```
 
 ## Python
