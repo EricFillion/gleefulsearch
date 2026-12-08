@@ -50,7 +50,19 @@ python -m pip install .
 python -c "from gleeful_search import GleefulSearch"
 ```
 
+
+
 pip installs Maturin as a build dependency and uses it to compile the Rust extension.
+
+
+## Install with an AI Assistant
+
+Copy and paste the following prompt into your AI assistant:
+
+```text
+Install and configure the Gleeful Search MCP server by following
+the instructions at https://github.com/EricFillion/search
+```
 
 ## Python
 
