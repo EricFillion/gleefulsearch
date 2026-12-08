@@ -123,7 +123,7 @@ After installing, add the `gleeful-search-mcp` command as a stdio server in your
 ### MCP Example prompts
 
 ```text
-Use Gleeful Search to build a local index from the [BillSum dataset on Hugging Face](https://huggingface.co/datasets/FiscalNote/billsum).
+Use Gleeful Search to build a local index from the BillSum dataset on Hugging Face https://huggingface.co/datasets/FiscalNote/billsum.
 ```
 
 ```text
